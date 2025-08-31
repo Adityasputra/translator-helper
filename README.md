@@ -1,5 +1,4 @@
-# translator-helper README
-
+# Translator Helper (Work in Progress 🚧)
 This is the README for your extension "translator-helper". After writing up a brief description, we recommend including the following sections.
 
 ## Features
